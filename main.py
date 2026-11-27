@@ -12,7 +12,7 @@ from pathlib import Path
 # The whole entry: one line, under 200 characters.
 # Revised after a first read-through: the extra "no sudden sitting up"
 # makes the fake prescription land harder than the original ending.
-LINE = "Sorry, can't come in today — I woke up with a severe case of bed gravity; my doctor says the only cure is eight more hours horizontal, zero spreadsheets, and absolutely no sudden sitting up."
+LINE = "Sorry, can't come in today — I woke up with a severe case of bed gravity; the doctor says the only cure is eight more hours horizontal, no spreadsheets, and under no circumstances any pants."
 
 
 def main() -> None:
